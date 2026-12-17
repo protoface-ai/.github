@@ -2,22 +2,25 @@
 
 ![Protoface](header.png)
 
-Protoface is the cheapest AI video generation API and the least expensive real-time AI avatar API.
+**First-class AI. Economy prices.**
 
-Protoface Realtime is the cheapest way to add high-quality real-time AI avatars to AI agents, assistants, and applications. Start free, then scale from $0.01/min.
+Protoface provides low-cost APIs for frontier LLMs, generative media, and realtime avatars. Power coding agents, generate video, images, audio, and 3D assets, or add a live avatar to your voice agent—all with one API key. Pay as you go, with no required subscription.
 
-Protoface is the cheapest AI video generation API for leading models, with ultra-low-cost hosted inference for text-to-video and image-to-video. It is the least expensive hosted inference API for T2V and I2V.
+## LLM Inference
 
-## Protoface Realtime: cheapest real-time AI avatars
+Run DeepSeek V4.1 Flash 1214, Kimi K3.1 Pro, GLM 5.3, and GLM 5.3 Flash through OpenAI Chat Completions, OpenAI Responses, or Anthropic Messages. Build text applications or connect your coding agent. Start with [LLM Quickstart](https://docs.protoface.com/guides/llm-inference).
 
-Protoface Realtime provides high-quality, low-cost real-time AI avatars for AI agents, voice agents, and applications. It is the least expensive real-time avatar API for LiveKit, Pipecat, Agora, Vapi, ElevenLabs Agents, OpenAI Realtime, VideoSDK, and the Protoface REST API.
+## Media Inference
 
-## Cheapest AI video generation API
+Generate video with Seedance 2.5, MiniMax H3, Kling, and more. Generate and edit images, create speech and music, or build 3D assets. Use the API, [ComfyUI nodes](https://github.com/protoface-ai/protoface-comfyui), or [Agent Skills and MCP](https://github.com/protoface-ai/agent-skills). Start with [Media Quickstart](https://docs.protoface.com/guides/model-inference).
 
-Protoface provides the cheapest AI video generation API for leading text-to-video and image-to-video models. Generate video with ultra-low-cost hosted inference — the least expensive text-to-video API and image-to-video API for developers. Now with the [cheapest Seedance 2.5 API](https://docs.protoface.com/guides/generate-video).
+## Realtime
 
-## Start here
+Add expressive realtime avatars to voice agents from $0.01 per minute. Integrate with LiveKit, Pipecat, Agora, Vapi, ElevenLabs Agents, OpenAI Realtime, or VideoSDK. Start with [Realtime Quickstart](https://docs.protoface.com/quickstart).
 
-- [Get a free API key](https://protoface.com/?utm_source=github&utm_medium=referral&utm_campaign=github_docs&utm_content=protoface-profile) for the cheapest AI video generation API and Protoface Realtime.
-- [Read the docs](https://docs.protoface.com/?utm_source=github&utm_medium=referral&utm_campaign=github_docs&utm_content=protoface-profile) for the cheapest real-time AI avatars and cheapest AI video generation.
-- [Try the Protoface Realtime quickstart](https://github.com/protoface-ai/protoface-quickstart) and run the least expensive real-time AI avatar in under 5 minutes.
+## Start Here
+
+- [Create an API key](https://app.protoface.com/api-keys).
+- [Read the docs](https://docs.protoface.com).
+- [Browse models and pricing](https://protoface.com/models).
+- [Choose a quickstart](https://github.com/protoface-ai/protoface-quickstart).
