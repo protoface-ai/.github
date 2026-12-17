@@ -20,7 +20,7 @@ Add expressive realtime avatars to voice agents from $0.01 per minute. Integrate
 
 ## Start Here
 
-- [Create an API key](https://app.protoface.com/api-keys).
-- [Read the docs](https://docs.protoface.com).
+- [Create an API key](https://protoface.com/?utm_source=github&utm_medium=referral&utm_campaign=github_docs&utm_content=protoface-profile).
+- [Read the docs](https://docs.protoface.com/?utm_source=github&utm_medium=referral&utm_campaign=github_docs&utm_content=protoface-profile).
 - [Browse models and pricing](https://protoface.com/models).
 - [Choose a quickstart](https://github.com/protoface-ai/protoface-quickstart).
